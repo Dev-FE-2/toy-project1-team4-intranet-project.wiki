@@ -10,7 +10,7 @@
 
 ## 규칙
 
-* [🛠️ 개발 환경 설정]()
+* [🛠️ 개발 환경 설정](https://github.com/Dev-FE-2/toy-project1-team4-intranet-project/wiki/%F0%9F%9B%A0%EF%B8%8F-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95)
 * [제목](링크)
 
 
