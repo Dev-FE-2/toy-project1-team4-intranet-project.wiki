@@ -26,8 +26,8 @@
 
 ## 회의록
 
-* [📋 Week1](#)
-* [📋 Week2](#)
-* [📋 Week3](#)
-* [📋 Week4](#)
-* [📋 Week5](#)
+* [📋 Week 1](https://github.com/Dev-FE-2/toy-project1-team4-intranet-project/wiki/%F0%9F%93%9D-Week-1)
+* [📋 Week 2](#)
+* [📋 Week 3](#)
+* [📋 Week 4](#)
+* [📋 Week 5](#)
