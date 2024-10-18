@@ -1,5 +1,5 @@
 
-## [🏡 홈](https://github.com/Dev-FE-2/toy-project1-team4-intranet-project/wiki)
+## [Home](https://github.com/Dev-FE-2/toy-project1-team4-intranet-project/wiki)
 
 
 ## 가이드
