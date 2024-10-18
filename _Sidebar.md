@@ -4,7 +4,7 @@
 
 ## 가이드
 
-* [🚀 프로젝트 시작 가이드](#)
+* [🚀 프로젝트 시작 가이드](https://github.com/Dev-FE-2/toy-project1-team4-intranet-project/wiki/%F0%9F%9A%80-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%8B%9C%EC%9E%91-%EA%B0%80%EC%9D%B4%EB%93%9C)
 * [🧐 PR(Pull Request) 확인 가이드](#)
 * [🆘 도움 요청 가이드](#)
 
