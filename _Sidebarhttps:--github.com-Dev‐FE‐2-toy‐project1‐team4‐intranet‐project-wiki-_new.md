@@ -21,7 +21,6 @@
 
 * [🔍 기능명세서](#)
 * [📐 기획서 & 디자인(피그마)](https://www.figma.com/design/qw2NDNxVO9g5RaGee5AF3r/%EC%9D%B4%EB%B8%90%ED%95%98%EA%B2%8C-4%EC%A1%B0?node-id=0-1&t=JNBOyMKOQqWBIqXf-1)
-* [🔒 보안 정책](#)
 
 
 ## 회의록
