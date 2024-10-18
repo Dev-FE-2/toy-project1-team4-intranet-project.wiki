@@ -14,7 +14,7 @@
 * [🛠️ 개발 환경 설정](https://github.com/Dev-FE-2/toy-project1-team4-intranet-project/wiki/%F0%9F%9B%A0%EF%B8%8F-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95)
 * [📖 코딩 규칙](#)
 * [🏗️ 프로젝트 구조](https://github.com/Dev-FE-2/toy-project1-team4-intranet-project/wiki/%F0%9F%8F%97-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0)
-* [👥 커밋 및 PR 규칙](#)
+* [👩‍💻 커밋 및 PR 규칙](#)
 
 
 ## 문서
