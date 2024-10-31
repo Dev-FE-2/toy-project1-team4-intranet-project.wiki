@@ -19,7 +19,7 @@
 
 ## 문서
 
-* [🔍 기능명세서](#)
+* [🔍 기능명세서 및 마일스톤](https://www.notion.so/4-1234935fae774923a74131d6211f76b4?pvs=4#1213259dc0c281e9adc5d1b612929b3c)
 * [📐 기획서 & 디자인(피그마)](https://www.figma.com/design/qw2NDNxVO9g5RaGee5AF3r/%EC%9D%B4%EB%B8%90%ED%95%98%EA%B2%8C-4%EC%A1%B0?node-id=0-1&t=JNBOyMKOQqWBIqXf-1)
 
 
