@@ -19,7 +19,7 @@
   - `comment`: 주석 추가 또는 수정
   - `rename`: 파일 또는 폴더명 변경
   - `remove`: 파일 삭제
-  - `!HOTFIX`: 긴급한 버그 수정
+  - `hotfix`: 긴급한 버그 수정
 
 <br/>
 <br/>
